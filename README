@@ -1,4 +1,4 @@
-SkillMap: OJT Career Preparation System
+# SkillMap: OJT Career Preparation System
 
 SkillMap is a front-end web application designed to help college students prepare for their On-the-Job Training (OJT). It allows students to discover internship opportunities, evaluate how well their current skills match internship requirements, identify skills they need to improve, and organize their achievements through an interactive e-portfolio.
 
@@ -16,7 +16,7 @@ Students have difficulty identifying the specific skills they are missing and wh
 The primary target users of SkillMap: OJT Career Preparation System are college students who are preparing for their On-the-Job Training (OJT), particularly students who need help finding internships, evaluating their skills, and preparing their portfolios.
 
 
-Proposed Solution
+##Proposed Solution
 
 1. Centralized Search and Filtering
 Provides an organized dashboard where students can search for internship opportunities and filter listings based on category and location.
@@ -27,7 +27,7 @@ Calculates a skill-match percentage for each internship based on the student's s
 3. Interactive E-Portfolio
 Provides a dedicated profile section where students can add, edit, and organize their skills, projects, certificates, and achievements.
 
-Main Features of SkillMap
+##Main Features of SkillMap
 - Dashboard – Displays an overview of internship opportunities, applications, and portfolio information.
 - Internship Finder – Allows students to search and filter OJT opportunities.
 - Skill Compatibility Checker – Shows the percentage of matching skills for each internship.
@@ -35,7 +35,7 @@ Main Features of SkillMap
 - E-Portfolio Manager – Helps students organize their skills, projects, certificates, and achievements.
 - Student Profile – Stores the student's basic information and course details.
 
-SkillMap Website Pages
+##SkillMap Website Pages
 
 1. Dashboard Page
 
